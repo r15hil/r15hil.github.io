@@ -1,5 +1,5 @@
 title: Rishil
-description: Notes, books, research, and small tools.
+description: Notes, books, research, words, and small tools.
 
 defaults:
   - scope:
@@ -18,3 +18,5 @@ nav:
     url: /misc/misc.html
   - title: Research
     url: /research/research.html
+  - title: Lexicon
+    url: /lexicon/lexicon.html

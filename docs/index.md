@@ -26,4 +26,8 @@ title: Home
     <strong>Research</strong>
     <span>Research questions and projects, with sources.</span>
   </a>
+  <a class="quick-card" href="{{ '/lexicon/lexicon.html' | relative_url }}">
+    <strong>Lexicon</strong>
+    <span>Words, real and made-up, one at a time.</span>
+  </a>
 </section>
