@@ -469,7 +469,9 @@ title: Books
 
 ## Books
 
-📚 The Handmaid's Tale: Margaret Atwood
+📚 The Testaments: Margaret Atwood
+
+✅ The Handmaid's Tale: Margaret Atwood - November 2026 🆗
 
 ✅ The Three-Body Problem: Cixin Liu - October 2026 🆗
 
