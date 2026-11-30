@@ -2,135 +2,239 @@
 title: Coffee
 ---
 
-☕ I drink coffee black.
+<div class="coffee-page" markdown="0">
 
+<section class="coffee-hero" aria-labelledby="coffee-title">
+  <p class="coffee-eyebrow">Tasting notes</p>
+  <h1 id="coffee-title">Coffee</h1>
+  <p class="coffee-lede">☕ I drink coffee black. Brewed with an AeroPress, one bag at a time, rated out of five.</p>
+  <ul class="coffee-stats" aria-label="At a glance">
+    <li><strong>9</strong><span>coffees tried</span></li>
+    <li><strong>6</strong><span>roasters</span></li>
+    <li><strong>3.2 / 5</strong><span>average rating</span></li>
+    <li><strong>Black</strong><span>AeroPress, always</span></li>
+  </ul>
+</section>
 
+<section class="coffee-advent" aria-label="Pact advent calendar">
+  <p class="coffee-advent-eyebrow">December · Pact advent calendar</p>
+  <p class="coffee-advent-text">One new coffee a day through December, tasted and added here as I go.</p>
+  <p class="coffee-advent-next"><strong>Day 1:</strong> to be confirmed from the sachet.</p>
+</section>
 
+<div class="coffee-controls">
+  <div class="coffee-filters" role="group" aria-label="Filter by roast">
+    <button type="button" class="coffee-chip is-active" data-filter="all">All roasts</button>
+    <button type="button" class="coffee-chip" data-filter="dark">Dark</button>
+    <button type="button" class="coffee-chip" data-filter="medium-dark">Medium / Dark</button>
+    <button type="button" class="coffee-chip" data-filter="medium">Medium</button>
+    <button type="button" class="coffee-chip" data-filter="medium-light">Medium / Light</button>
+  </div>
+  <label class="coffee-sort">Sort
+    <select id="coffee-sort">
+      <option value="tried">Order tried</option>
+      <option value="rated">Highest rated</option>
+      <option value="price">Lowest price</option>
+    </select>
+  </label>
+</div>
 
-## M&S - French Style
+<p class="coffee-empty" id="coffee-empty" hidden>No coffees match that roast.</p>
 
-**Roaster/Brand:** M&S  
-**Origin:** United Kingdom (that's what it says???)  
-**Roast:**: Dark  
-**Brew Method:** AeroPress  
-**Price:** £7.95 / 500g  
-**Rating:** 4/5  
+<div class="coffee-list" id="coffee-list">
 
-**Notes:**
-Really enjoyable. Deep flavour, sweet but in an earthy heavy sense. Medium mouth feel, not a lot of aroma though. No bitterness or drying feeling. Reliable dark roast.
+<article class="coffee-card" data-roast="dark" data-rating="4" data-price="7.95">
+  <header class="coffee-card-head">
+    <div>
+      <h2>M&amp;S — French Style</h2>
+      <p class="coffee-roaster">M&amp;S</p>
+    </div>
+    <p class="coffee-stars" role="img" aria-label="Rated 4 out of 5">★★★★<span aria-hidden="true">☆</span><span class="coffee-rating-num">4/5</span></p>
+  </header>
+  <p class="coffee-roast"><span>Roast · Dark</span><span class="coffee-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
+  <dl class="coffee-meta">
+    <div><dt>Origin</dt><dd>United Kingdom (that’s what it says???)</dd></div>
+    <div><dt>Brew</dt><dd>AeroPress</dd></div>
+    <div><dt>Price</dt><dd>£7.95 / 500g</dd></div>
+  </dl>
+  <p class="coffee-notes">Really enjoyable. Deep flavour, sweet but in an earthy heavy sense. Medium mouth feel, not a lot of aroma though. No bitterness or drying feeling. Reliable dark roast.</p>
+</article>
 
+<article class="coffee-card" data-roast="dark" data-rating="2" data-price="18.75">
+  <header class="coffee-card-head">
+    <div>
+      <h2>Union — Revelation Blend</h2>
+      <p class="coffee-roaster">Union</p>
+    </div>
+    <p class="coffee-stars" role="img" aria-label="Rated 2 out of 5">★★<span aria-hidden="true">☆☆☆</span><span class="coffee-rating-num">2/5</span></p>
+  </header>
+  <p class="coffee-roast"><span>Roast · Dark</span><span class="coffee-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
+  <dl class="coffee-meta">
+    <div><dt>Origin</dt><dd>Guatemala, El Salvador, Rwanda, Burundi and Costa Rica</dd></div>
+    <div><dt>Brew</dt><dd>AeroPress</dd></div>
+    <div><dt>Price</dt><dd>£18.75 / 500g</dd></div>
+  </dl>
+  <p class="coffee-notes">Was alright, nothing special. Wasn’t much flavour, just hint of sweetness.</p>
+</article>
 
+<article class="coffee-card" data-roast="dark" data-rating="3" data-price="26.00">
+  <header class="coffee-card-head">
+    <div>
+      <h2>Coffee World — Greek Coffee Special</h2>
+      <p class="coffee-roaster">Coffee Island</p>
+    </div>
+    <p class="coffee-stars" role="img" aria-label="Rated 3 out of 5">★★★<span aria-hidden="true">☆☆</span><span class="coffee-rating-num">3/5</span></p>
+  </header>
+  <p class="coffee-context">Got this as a gift, not entirely sure it was actually roasted in Greece though…</p>
+  <p class="coffee-roast"><span>Roast · Dark</span><span class="coffee-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
+  <dl class="coffee-meta">
+    <div><dt>Origin</dt><dd>Brazil, Ethiopia, India</dd></div>
+    <div><dt>Brew</dt><dd>AeroPress</dd></div>
+    <div><dt>Price</dt><dd>£26.00 / 500g (I think)</dd></div>
+  </dl>
+  <p class="coffee-notes">Good bitterness and acidity but not too acidic. Heavy mouthfeel in a good way. Deep earthy aroma. Solid coffee overall.</p>
+</article>
 
+<article class="coffee-card" data-roast="medium" data-rating="3" data-price="10.46">
+  <header class="coffee-card-head">
+    <div>
+      <h2>M&amp;S — Organic Nicaraguan Ground Coffee</h2>
+      <p class="coffee-roaster">Marks &amp; Spencer</p>
+    </div>
+    <p class="coffee-stars" role="img" aria-label="Rated 3 out of 5">★★★<span aria-hidden="true">☆☆</span><span class="coffee-rating-num">3/5</span></p>
+  </header>
+  <p class="coffee-context">I accidentally bought ground coffee, didn’t check if they were beans but we move…</p>
+  <p class="coffee-roast"><span>Roast · Medium</span><span class="coffee-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
+  <dl class="coffee-meta">
+    <div><dt>Origin</dt><dd>Nicaragua</dd></div>
+    <div><dt>Brew</dt><dd>AeroPress</dd></div>
+    <div><dt>Price</dt><dd>£10.46 / 500g</dd></div>
+  </dl>
+  <p class="coffee-notes">Smooth, slightly chocolatey with a hint of nuttiness and gentle depth. Subtle chocolate aroma that fills the room lightly. Pleasant medium-full body. Another reliable M&amp;S coffee, pretty solid medium roast option.</p>
+</article>
 
-## Union - Revelation Blend
+<article class="coffee-card" data-roast="medium-dark" data-rating="4" data-price="19.90">
+  <header class="coffee-card-head">
+    <div>
+      <h2>Pact Coffee — House Blend ☕</h2>
+      <p class="coffee-roaster">Pact Coffee</p>
+    </div>
+    <p class="coffee-stars" role="img" aria-label="Rated 4 out of 5">★★★★<span aria-hidden="true">☆</span><span class="coffee-rating-num">4/5</span></p>
+  </header>
+  <p class="coffee-roast"><span>Roast · Medium / Dark</span><span class="coffee-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
+  <dl class="coffee-meta">
+    <div><dt>Origin</dt><dd>Blend</dd></div>
+    <div><dt>Brew</dt><dd>AeroPress</dd></div>
+    <div><dt>Price</dt><dd>£19.90 / 500g</dd></div>
+  </dl>
+  <p class="coffee-notes">Milk-chocolatey with light caramel sweetness, medium-full body, subtle aroma. Reliable but a bit pricey — can get better value elsewhere.</p>
+</article>
 
-**Roaster/Brand:** Union  
-**Origin:** Guatemala, El Salvador, Rwanda, Burundi and Costa Rica  
-**Roast:**: Dark  
-**Brew Method:** AeroPress  
-**Price:** £18.75 / 500g  
-**Rating:** 2/5  
+<article class="coffee-card" data-roast="dark" data-rating="3" data-price="9.91">
+  <header class="coffee-card-head">
+    <div>
+      <h2>M&amp;S — Peruvian Coffee Beans ☕</h2>
+      <p class="coffee-roaster">Marks &amp; Spencer</p>
+    </div>
+    <p class="coffee-stars" role="img" aria-label="Rated 3 out of 5">★★★<span aria-hidden="true">☆☆</span><span class="coffee-rating-num">3/5</span></p>
+  </header>
+  <p class="coffee-roast"><span>Roast · Dark</span><span class="coffee-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
+  <dl class="coffee-meta">
+    <div><dt>Origin</dt><dd>Peru</dd></div>
+    <div><dt>Brew</dt><dd>AeroPress</dd></div>
+    <div><dt>Price</dt><dd>£9.91 / 500g</dd></div>
+  </dl>
+  <p class="coffee-notes">Deep earthy notes, bold roast without overwhelming bitterness. Fills the kitchen with pleasant nutty scent. Reliable choice for a stronger roast.</p>
+</article>
 
-**Notes:**
-Was alright, nothing special. Wasn't much flavour, just hint of sweetness.
+<article class="coffee-card" data-roast="medium-light" data-rating="4" data-price="7.71">
+  <header class="coffee-card-head">
+    <div>
+      <h2>M&amp;S — Roast &amp; Ritual ☕</h2>
+      <p class="coffee-roaster">Marks &amp; Spencer</p>
+    </div>
+    <p class="coffee-stars" role="img" aria-label="Rated 4 out of 5">★★★★<span aria-hidden="true">☆</span><span class="coffee-rating-num">4/5</span></p>
+  </header>
+  <p class="coffee-roast"><span>Roast · Medium / Light</span><span class="coffee-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
+  <dl class="coffee-meta">
+    <div><dt>Origin</dt><dd>Brazil, Ethiopia, Peru</dd></div>
+    <div><dt>Brew</dt><dd>AeroPress</dd></div>
+    <div><dt>Price</dt><dd>£7.71 / 500g</dd></div>
+  </dl>
+  <p class="coffee-notes">Sweet, earthy, fruity flavor with hardly any bitterness. Mild aroma but great mouthfeel. Extremely reliable everyday coffee.</p>
+</article>
 
+<article class="coffee-card" data-roast="medium-dark" data-rating="3" data-price="16.00">
+  <header class="coffee-card-head">
+    <div>
+      <h2>Caravan — The Daily All Day Blend ☕</h2>
+      <p class="coffee-roaster">Caravan</p>
+    </div>
+    <p class="coffee-stars" role="img" aria-label="Rated 3 out of 5">★★★<span aria-hidden="true">☆☆</span><span class="coffee-rating-num">3/5</span></p>
+  </header>
+  <p class="coffee-roast"><span>Roast · Medium / Dark</span><span class="coffee-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
+  <dl class="coffee-meta">
+    <div><dt>Origin</dt><dd>Guatemala, Peru, Brazil</dd></div>
+    <div><dt>Brew</dt><dd>AeroPress</dd></div>
+    <div><dt>Price</dt><dd>£16.00 / 500g</dd></div>
+  </dl>
+  <p class="coffee-notes">Nutty notes with balanced bitterness. Aroma lacking but decent flavor. Enjoyable but overpriced; wouldn’t choose regularly.</p>
+</article>
 
+<article class="coffee-card" data-roast="medium-dark" data-rating="3" data-price="9.00">
+  <header class="coffee-card-head">
+    <div>
+      <h2>Ueshima Coffee Company — House Blend ☕</h2>
+      <p class="coffee-roaster">Ueshima Coffee Company</p>
+    </div>
+    <p class="coffee-stars" role="img" aria-label="Rated 3 out of 5">★★★<span aria-hidden="true">☆☆</span><span class="coffee-rating-num">3/5</span></p>
+  </header>
+  <p class="coffee-roast"><span>Roast · Medium / Dark</span><span class="coffee-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
+  <dl class="coffee-meta">
+    <div><dt>Origin</dt><dd>Between the Tropics of Cancer and Capricorn</dd></div>
+    <div><dt>Brew</dt><dd>AeroPress</dd></div>
+    <div><dt>Price</dt><dd>£9.00 / 500g</dd></div>
+  </dl>
+  <p class="coffee-notes">Mainly bitter with subtle sweetness. Pleasant aroma with caramel notes. Slightly thick and drying mouthfeel, which detracts slightly.</p>
+</article>
 
-## Coffee World - Greek Coffee Special
+</div>
 
-Got this as a gift, not entirely sure it was actually roasted in Greece though...
+<script>
+(function () {
+  var list = document.getElementById('coffee-list');
+  if (!list) return;
+  var cards = Array.prototype.slice.call(list.querySelectorAll('.coffee-card'));
+  var empty = document.getElementById('coffee-empty');
+  var chips = document.querySelectorAll('.coffee-chip');
+  var sort = document.getElementById('coffee-sort');
+  var active = 'all';
+  function apply() {
+    var visible = 0;
+    cards.forEach(function (card) {
+      var show = active === 'all' || card.getAttribute('data-roast') === active;
+      card.hidden = !show;
+      if (show) visible += 1;
+    });
+    if (empty) empty.hidden = visible !== 0;
+  }
+  function sortCards() {
+    var mode = sort ? sort.value : 'tried';
+    var ordered = cards.slice();
+    if (mode === 'rated') ordered.sort(function (a, b) { return (+b.getAttribute('data-rating')) - (+a.getAttribute('data-rating')); });
+    if (mode === 'price') ordered.sort(function (a, b) { return (+a.getAttribute('data-price')) - (+b.getAttribute('data-price')); });
+    ordered.forEach(function (card) { list.appendChild(card); });
+  }
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      active = chip.getAttribute('data-filter');
+      apply();
+    });
+  });
+  if (sort) sort.addEventListener('change', function () { sortCards(); apply(); });
+})();
+</script>
 
-**Roaster/Brand:** Coffee Island  
-**Origin:** Brazil, Ethiopia, India  
-**Roast:** Dark  
-**Brew Method:** AeroPress  
-**Price:** £26.00 / 500g (I think)  
-**Rating:** 3/5  
-
-**Notes:**
-Good bitterness and acidity but not too acidic. Heavy mouthfeel in a good way. Deep earthy aroma. Solid coffee overall.
-
-
-
-## M&S - Organic Nicaraguan Ground Coffee
-
-I accidentally bought ground coffee, didn't check if they were beans but we move...
-
-**Roaster/Brand:** Marks & Spencer  
-**Origin:** Nicaragua  
-**Roast:** Medium  
-**Brew Method:** AeroPress  
-**Price:** £10.46 / 500g  
-**Rating:** 3/5  
-
-**Notes:**
-Smooth, slightly chocolatey with a hint of nuttiness and gentle depth. Subtle chocolate aroma that fills the room lightly. Pleasant medium-full body. Another reliable M&S coffee, pretty solid medium roast option.
-
-
-
-## Pact Coffee - House Blend ☕
-
-**Roaster/Brand:** Pact Coffee  
-**Origin:** Blend  
-**Roast:** Medium/Dark  
-**Brew Method:** AeroPress  
-**Price:** £19.90 / 500g  
-**Rating:** 4/5  
-
-**Notes:**
-Milk-chocolatey with light caramel sweetness, medium-full body, subtle aroma. Reliable but a bit pricey — can get better value elsewhere.
-
-
-
-## M&S - Peruvian Coffee Beans ☕
-
-**Roaster/Brand:** Marks & Spencer  
-**Origin:** Peru  
-**Roast:** Dark  
-**Brew Method:** AeroPress  
-**Price:** £9.91 / 500g  
-**Rating:** 3/5  
-
-**Notes:**
-Deep earthy notes, bold roast without overwhelming bitterness. Fills the kitchen with pleasant nutty scent. Reliable choice for a stronger roast.
-
-
-
-## M&S - Roast & Ritual ☕
-
-**Roaster/Brand:** Marks & Spencer  
-**Origin:** Brazil, Ethiopia, Peru  
-**Roast:** Medium/Light  
-**Brew Method:** AeroPress  
-**Price:** £7.71 / 500g  
-**Rating:** 4/5  
-**Notes:**
-Sweet, earthy, fruity flavor with hardly any bitterness. Mild aroma but great mouthfeel. Extremely reliable everyday coffee.
-
-
-
-## Caravan - The Daily All Day Blend ☕
-
-**Roaster/Brand:** Caravan  
-**Origin:** Guatemala, Peru, Brazil  
-**Brew Method:** AeroPress  
-**Roast:** Medium/Dark  
-**Price:** £16.00 / 500g  
-**Rating:** 3/5  
-
-**Notes:**
-Nutty notes with balanced bitterness. Aroma lacking but decent flavor. Enjoyable but overpriced; wouldn’t choose regularly.
-
-
-
-## Ueshima Coffee Company - House Blend ☕
-
-**Roaster/Brand:** Ueshima Coffee Company  
-**Origin:** Between the Tropics of Cancer and Capricorn  
-**Roast:** Medium/Dark  
-**Brew Method:** AeroPress  
-**Price:** £9.00 / 500g  
-**Rating:** 3/5  
-
-**Notes:**
-Mainly bitter with subtle sweetness. Pleasant aroma with caramel notes. Slightly thick and drying mouthfeel, which detracts slightly.
+</div>

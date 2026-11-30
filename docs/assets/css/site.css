@@ -530,3 +530,310 @@ button:hover,
     display: none;
   }
 }
+
+/* Coffee page — warm café, minimal. Scoped to .coffee-page only. */
+.coffee-page {
+  --coffee-bg: #faf5ec;
+  --coffee-card: #fffdf8;
+  --coffee-ink: #2e2118;
+  --coffee-muted: #7a6a5c;
+  --coffee-line: #e7dccb;
+  --coffee-brown: #5c3a21;
+  --coffee-caramel: #b07d4f;
+  --coffee-caramel-soft: #f3e6d3;
+  color: var(--coffee-ink);
+}
+
+.coffee-page .coffee-hero {
+  padding: 0.5rem 0 1.5rem;
+  border-bottom: 1px solid var(--coffee-line);
+}
+
+.coffee-page .coffee-eyebrow {
+  margin: 0 0 0.6rem;
+  color: var(--coffee-caramel);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.coffee-page h1 {
+  margin: 0 0 0.6rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.coffee-page .coffee-lede {
+  max-width: 34rem;
+  margin: 0;
+  color: var(--coffee-muted);
+  font-size: 1.1rem;
+}
+
+.coffee-page .coffee-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.coffee-page .coffee-stats li {
+  display: grid;
+  gap: 0;
+}
+
+.coffee-page .coffee-stats strong {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.coffee-page .coffee-stats span {
+  color: var(--coffee-muted);
+  font-size: 0.85rem;
+}
+
+.coffee-page .coffee-advent {
+  margin: 1.5rem 0 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--coffee-line);
+  border-left: 4px solid var(--coffee-caramel);
+  border-radius: var(--radius);
+  background: var(--coffee-caramel-soft);
+}
+
+.coffee-page .coffee-advent p {
+  margin: 0.2rem 0;
+  color: var(--coffee-ink);
+}
+
+.coffee-page .coffee-advent-eyebrow {
+  color: var(--coffee-brown);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.coffee-page .coffee-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 1.75rem 0 1.25rem;
+}
+
+.coffee-page .coffee-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.coffee-page .coffee-chip {
+  width: auto;
+  padding: 0.45rem 0.8rem;
+  color: var(--coffee-brown);
+  font-size: 0.9rem;
+  font-weight: 700;
+  border: 1px solid var(--coffee-line);
+  border-radius: 999px;
+  background: var(--coffee-card);
+  cursor: pointer;
+}
+
+.coffee-page .coffee-chip:hover {
+  border-color: var(--coffee-caramel);
+}
+
+.coffee-page .coffee-chip.is-active {
+  color: #fffdf8;
+  border-color: var(--coffee-brown);
+  background: var(--coffee-brown);
+}
+
+.coffee-page .coffee-sort {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--coffee-muted);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.coffee-page .coffee-sort select {
+  padding: 0.45rem 0.6rem;
+  color: var(--coffee-ink);
+  border: 1px solid var(--coffee-line);
+  border-radius: var(--radius);
+  background: var(--coffee-card);
+  font: inherit;
+}
+
+.coffee-page .coffee-empty {
+  color: var(--coffee-muted);
+}
+
+.coffee-page .coffee-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.coffee-page .coffee-card {
+  padding: 1.25rem 1.4rem;
+  border: 1px solid var(--coffee-line);
+  border-radius: 12px;
+  background: var(--coffee-card);
+  box-shadow: 0 8px 24px rgba(92, 58, 33, 0.06);
+}
+
+.coffee-page .coffee-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.coffee-page .coffee-card h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.coffee-page .coffee-roaster {
+  margin: 0.15rem 0 0;
+  color: var(--coffee-muted);
+  font-size: 0.92rem;
+}
+
+.coffee-page .coffee-stars {
+  flex-shrink: 0;
+  margin: 0;
+  color: var(--coffee-caramel);
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.coffee-page .coffee-stars span[aria-hidden="true"] {
+  color: #d8cbb8;
+}
+
+.coffee-page .coffee-rating-num {
+  margin-left: 0.35rem;
+  color: var(--coffee-muted);
+  font-size: 0.85rem;
+  letter-spacing: 0;
+}
+
+.coffee-page .coffee-context {
+  margin: 0.75rem 0 0;
+  color: var(--coffee-muted);
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+.coffee-page .coffee-roast {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0.9rem 0 0;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--coffee-line);
+  color: var(--coffee-brown);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.coffee-page .coffee-meter {
+  display: inline-flex;
+  gap: 0.3rem;
+}
+
+.coffee-page .coffee-meter i {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 999px;
+  background: #e7dccb;
+}
+
+.coffee-page .coffee-card[data-roast="medium-light"] .coffee-meter i:nth-child(-n+2),
+.coffee-page .coffee-card[data-roast="medium"] .coffee-meter i:nth-child(-n+3),
+.coffee-page .coffee-card[data-roast="medium-dark"] .coffee-meter i:nth-child(-n+4),
+.coffee-page .coffee-card[data-roast="dark"] .coffee-meter i {
+  background: var(--coffee-caramel);
+}
+
+.coffee-page .coffee-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0.9rem 0 0;
+}
+
+.coffee-page .coffee-meta div {
+  min-width: 0;
+}
+
+.coffee-page .coffee-meta dt {
+  color: var(--coffee-muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.coffee-page .coffee-meta dd {
+  margin: 0.15rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.coffee-page .coffee-notes {
+  margin: 0.9rem 0 0;
+  color: #4a3a2c;
+}
+
+@media (max-width: 760px) {
+  .coffee-page .coffee-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .coffee-page .coffee-card-head {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .coffee-page {
+    --coffee-bg: #241a12;
+    --coffee-card: #2e2117;
+    --coffee-ink: #f3e9da;
+    --coffee-muted: #c4b199;
+    --coffee-line: #4a3826;
+    --coffee-brown: #e8c9a0;
+    --coffee-caramel: #d9a05f;
+    --coffee-caramel-soft: #3a2a1a;
+  }
+
+  .coffee-page .coffee-notes {
+    color: #e9dcc8;
+  }
+
+  .coffee-page .coffee-meter i {
+    background: #4a3826;
+  }
+
+  .coffee-page .coffee-stars span[aria-hidden="true"] {
+    color: #6b5844;
+  }
+}
