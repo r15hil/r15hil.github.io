@@ -5,9 +5,9 @@
   --text: #161b22;
   --muted: #68707d;
   --border: #ded7ca;
-  --accent: #0d9488;
-  --accent-strong: #0f766e;
-  --accent-soft: #d8f4ee;
+  --accent: #8a5a2b;
+  --accent-strong: #5f3d1e;
+  --accent-soft: #efe0c8;
   --shadow: 0 24px 70px rgba(22, 27, 34, 0.14);
   --radius: 8px;
   color-scheme: light;
@@ -30,8 +30,8 @@ body {
   font-size: 17px;
   line-height: 1.65;
   background:
-    radial-gradient(circle at 14% 8%, rgba(13, 148, 136, 0.18), transparent 24rem),
-    radial-gradient(circle at 86% 20%, rgba(20, 83, 45, 0.10), transparent 22rem),
+    radial-gradient(circle at 14% 8%, rgba(138, 90, 43, 0.18), transparent 24rem),
+    radial-gradient(circle at 86% 20%, rgba(138, 90, 43, 0.10), transparent 22rem),
     linear-gradient(180deg, #fbfaf6 0%, var(--bg) 48rem);
 }
 
@@ -55,7 +55,7 @@ a {
 }
 
 a:hover {
-  color: #0b4f4a;
+  color: #4a2f16;
 }
 
 img,
@@ -167,7 +167,7 @@ td {
   color: white;
   background: var(--accent);
   border-radius: 8px;
-  box-shadow: 0 10px 24px rgba(15, 118, 110, 0.22);
+  box-shadow: 0 10px 24px rgba(95, 61, 30, 0.22);
 }
 
 .nav-links {
@@ -187,7 +187,7 @@ td {
 
 .nav-links a:hover {
   color: var(--text);
-  background: rgba(15, 118, 110, 0.09);
+  background: rgba(95, 61, 30, 0.09);
 }
 
 .page-shell {
@@ -273,11 +273,11 @@ td {
   width: min(28vw, 18rem);
   aspect-ratio: 1;
   transform: translateY(-50%);
-  border: 1px solid rgba(13, 148, 136, 0.18);
+  border: 1px solid rgba(138, 90, 43, 0.18);
   border-radius: 8px;
   background:
     linear-gradient(135deg, rgba(255, 255, 255, 0.40), rgba(255, 255, 255, 0.05)),
-    repeating-linear-gradient(135deg, rgba(13, 148, 136, 0.14) 0 1px, transparent 1px 16px);
+    repeating-linear-gradient(135deg, rgba(138, 90, 43, 0.14) 0 1px, transparent 1px 16px);
   box-shadow: var(--shadow);
   opacity: 0.9;
   pointer-events: none;
@@ -292,7 +292,7 @@ td {
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  border: 1px solid rgba(13, 148, 136, 0.22);
+  border: 1px solid rgba(138, 90, 43, 0.22);
   border-radius: 999px;
   background: rgba(216, 244, 238, 0.54);
 }
@@ -338,8 +338,8 @@ td {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 18% 16%, rgba(13, 148, 136, 0.16), transparent 34%),
-    linear-gradient(135deg, transparent 58%, rgba(13, 148, 136, 0.10));
+    radial-gradient(circle at 18% 16%, rgba(138, 90, 43, 0.16), transparent 34%),
+    linear-gradient(135deg, transparent 58%, rgba(138, 90, 43, 0.10));
   opacity: 0;
   transition: opacity 180ms ease;
 }
@@ -360,7 +360,7 @@ td {
 .quick-card:hover {
   transform: translateY(-6px);
   color: var(--text);
-  border-color: rgba(13, 148, 136, 0.40);
+  border-color: rgba(138, 90, 43, 0.40);
   box-shadow: var(--shadow);
 }
 
@@ -416,7 +416,7 @@ td {
 
 .link-grid a:hover {
   color: var(--accent-strong);
-  border-color: rgba(15, 118, 110, 0.32);
+  border-color: rgba(95, 61, 30, 0.32);
 }
 
 .date-pill {
