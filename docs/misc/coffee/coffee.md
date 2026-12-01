@@ -9,9 +9,9 @@ title: Coffee
   <h1 id="coffee-title">Coffee</h1>
   <p class="coffee-lede">☕ I drink coffee black. Brewed with an AeroPress, one bag at a time, rated out of five.</p>
   <ul class="coffee-stats" aria-label="At a glance">
-    <li><strong>9</strong><span>coffees tried</span></li>
+    <li><strong>10</strong><span>coffees tried</span></li>
     <li><strong>6</strong><span>roasters</span></li>
-    <li><strong>3.2 / 5</strong><span>average rating</span></li>
+    <li><strong>3.1 / 5</strong><span>average rating</span></li>
     <li><strong>Black</strong><span>AeroPress, always</span></li>
   </ul>
 </section>
@@ -19,7 +19,7 @@ title: Coffee
 <section class="coffee-advent" aria-label="Pact advent calendar">
   <p class="coffee-advent-eyebrow">December · Pact advent calendar</p>
   <p class="coffee-advent-text">One new coffee a day through December, tasted and added here as I go.</p>
-  <p class="coffee-advent-next"><strong>Day 1:</strong> to be confirmed from the sachet.</p>
+  <p class="coffee-advent-next"><strong>Day 1 done:</strong> El Diamante La Reserva — 2/5. <strong>Day 2:</strong> to be confirmed from the sachet.</p>
 </section>
 
 <div class="coffee-controls">
@@ -42,6 +42,22 @@ title: Coffee
 <p class="coffee-empty" id="coffee-empty" hidden>No coffees match that roast.</p>
 
 <div class="coffee-list" id="coffee-list">
+
+<article class="coffee-card" data-roast="medium" data-rating="2" data-price="1.60">
+  <header class="coffee-card-head">
+    <div>
+      <h2>Pact Coffee — El Diamante La Reserva (Advent Day 1)</h2>
+      <p class="coffee-roaster">Pact Coffee</p>
+    </div>
+    <p class="coffee-stars" role="img" aria-label="Rated 2 out of 5">★★<span aria-hidden="true">☆☆☆</span><span class="coffee-rating-num">2/5</span></p>
+  </header>
+  <p class="coffee-roast"><span>Roast · Medium</span><span class="coffee-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
+  <dl class="coffee-meta">
+    <div><dt>Origin</dt><dd>Colombia — Buenos Aires farm, Maria Del Rosario Ariza Coy; Catuai and Castillo, washed</dd></div>
+    <div><dt>Brew</dt><dd>AeroPress</dd></div>
+  </dl>
+  <p class="coffee-notes">Aroma not strong. Very light mouthfeel, not thick at all. Didn’t taste the milk chocolate from the card. Slight background bitterness with a light, lingering finish. Tastes lighter than a medium roast to me. First tasting only.</p>
+</article>
 
 <article class="coffee-card" data-roast="dark" data-rating="4" data-price="7.95">
   <header class="coffee-card-head">
