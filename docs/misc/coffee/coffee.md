@@ -56,7 +56,7 @@ title: Coffee
     <div><dt>Origin</dt><dd>Colombia — Buenos Aires farm, Maria Del Rosario Ariza Coy; Catuai and Castillo, washed</dd></div>
     <div><dt>Brew</dt><dd>AeroPress</dd></div>
   </dl>
-  <p class="coffee-notes">Aroma not strong. Very light mouthfeel, not thick at all. Didn’t taste the milk chocolate from the card. Slight background bitterness with a light, lingering finish. Tastes lighter than a medium roast to me. First tasting only. Might not have been a fair review — I think I messed up on the grind size.</p>
+  <p class="coffee-notes">Aroma not strong. Very light mouthfeel, not thick at all. Didn’t taste the milk chocolate from the card. Slight background bitterness with a light, lingering finish. Tastes lighter than a medium roast to me. First tasting only. Might not have been a fair review — I think I messed up on the grind size, which is why the flavour wasn’t extracted as much.</p>
 </article>
 
 <article class="coffee-card" data-roast="dark" data-rating="4" data-price="7.95">
