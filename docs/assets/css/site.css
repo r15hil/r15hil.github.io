@@ -765,6 +765,7 @@ button:hover,
   background: #e7dccb;
 }
 
+.coffee-page .coffee-card[data-roast="light"] .coffee-meter i:nth-child(-n+1),
 .coffee-page .coffee-card[data-roast="medium-light"] .coffee-meter i:nth-child(-n+2),
 .coffee-page .coffee-card[data-roast="medium"] .coffee-meter i:nth-child(-n+3),
 .coffee-page .coffee-card[data-roast="medium-dark"] .coffee-meter i:nth-child(-n+4),
