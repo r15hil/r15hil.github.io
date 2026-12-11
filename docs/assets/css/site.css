@@ -733,6 +733,24 @@ button:hover,
   letter-spacing: 0;
 }
 
+.coffee-page .coffee-half-star {
+  position: relative;
+  display: inline-block;
+  color: #d8cbb8;
+}
+
+.coffee-page .coffee-half-star::before {
+  content: "☆";
+}
+
+.coffee-page .coffee-half-star > span {
+  position: absolute;
+  left: 0;
+  width: 50%;
+  overflow: hidden;
+  color: var(--coffee-caramel);
+}
+
 .coffee-page .coffee-context {
   margin: 0.75rem 0 0;
   color: var(--coffee-muted);
