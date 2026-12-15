@@ -9,9 +9,9 @@ title: Coffee
   <h1 id="coffee-title">Coffee</h1>
   <p class="coffee-lede">☕ I drink coffee black. Brewed with an AeroPress, one bag at a time, rated out of five.</p>
   <ul class="coffee-stats" aria-label="At a glance">
-    <li><strong>22</strong><span>coffees tried</span></li>
+    <li><strong>23</strong><span>coffees tried</span></li>
     <li><strong>6</strong><span>roasters</span></li>
-    <li><strong>3.2 / 5</strong><span>average rating</span></li>
+    <li><strong>3.1 / 5</strong><span>average rating</span></li>
     <li><strong>Black</strong><span>AeroPress, always</span></li>
   </ul>
 </section>
@@ -19,7 +19,7 @@ title: Coffee
 <section class="coffee-advent" aria-label="Pact advent calendar">
   <p class="coffee-advent-eyebrow">December · Pact advent calendar</p>
   <p class="coffee-advent-text">One new coffee a day through December, tasted and added here as I go.</p>
-  <p class="coffee-advent-next"><strong>Day 13 done:</strong> El Cedral — 3.5/5. <strong>Day 14:</strong> to be confirmed from the sachet.</p>
+  <p class="coffee-advent-next"><strong>Day 14 done:</strong> Kiamabara — 2/5. <strong>Day 15:</strong> to be confirmed from the sachet.</p>
 </section>
 
 <div class="coffee-controls">
@@ -43,6 +43,22 @@ title: Coffee
 <p class="coffee-empty" id="coffee-empty" hidden>No coffees match that roast.</p>
 
 <div class="coffee-list" id="coffee-list">
+
+<article class="coffee-card" data-roast="light" data-rating="2">
+  <header class="coffee-card-head">
+    <div>
+      <h2>Pact Coffee — Kiamabara (Advent Day 14)</h2>
+      <p class="coffee-roaster">Pact Coffee</p>
+    </div>
+    <p class="coffee-stars" role="img" aria-label="Rated 2 out of 5">★★<span aria-hidden="true">☆☆☆</span><span class="coffee-rating-num">2/5</span></p>
+  </header>
+  <p class="coffee-roast"><span>Roast · Light</span><span class="coffee-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
+  <dl class="coffee-meta">
+    <div><dt>Origin</dt><dd>Kenya — Nyeri County smallholder growers, Kiamabara Factory; SL28, SL34 and Ruiru11, washed</dd></div>
+    <div><dt>Brew</dt><dd>AeroPress</dd></div>
+  </dl>
+  <p class="coffee-notes">I could taste the blackcurrant, with a slight lemon hint in the finish. Juicy and refreshing — a summer cup. Syrupy mouthfeel with a slight lingering finish. Aroma noted. Not my go-to flavour, to be honest. First tasting only.</p>
+</article>
 
 <article class="coffee-card" data-roast="medium" data-rating="3.5">
   <header class="coffee-card-head">
