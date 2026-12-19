@@ -9,9 +9,9 @@ title: Coffee
   <h1 id="coffee-title">Coffee</h1>
   <p class="coffee-lede">☕ I drink coffee black. Brewed with an AeroPress, one bag at a time, rated out of five.</p>
   <ul class="coffee-stats" aria-label="At a glance">
-    <li><strong>25</strong><span>coffees tried</span></li>
+    <li><strong>26</strong><span>coffees tried</span></li>
     <li><strong>6</strong><span>roasters</span></li>
-    <li><strong>3.1 / 5</strong><span>average rating</span></li>
+    <li><strong>3.0 / 5</strong><span>average rating</span></li>
     <li><strong>Black</strong><span>AeroPress, always</span></li>
   </ul>
 </section>
@@ -19,7 +19,7 @@ title: Coffee
 <section class="coffee-advent" aria-label="Pact advent calendar">
   <p class="coffee-advent-eyebrow">December · Pact advent calendar</p>
   <p class="coffee-advent-text">One new coffee a day through December, tasted and added here as I go.</p>
-  <p class="coffee-advent-next"><strong>Day 16 done:</strong> Integral Cipres — 1/5. <strong>Day 17:</strong> to be confirmed from the sachet.</p>
+  <p class="coffee-advent-next"><strong>Day 17 done:</strong> Fazenda Sassafrás — 2.5/5. <strong>Day 18:</strong> to be confirmed from the sachet.</p>
 </section>
 
 <div class="coffee-controls">
@@ -43,6 +43,22 @@ title: Coffee
 <p class="coffee-empty" id="coffee-empty" hidden>No coffees match that roast.</p>
 
 <div class="coffee-list" id="coffee-list">
+
+<article class="coffee-card" data-roast="medium-dark" data-rating="2.5">
+  <header class="coffee-card-head">
+    <div>
+      <h2>Pact Coffee — Fazenda Sassafrás (Advent Day 17)</h2>
+      <p class="coffee-roaster">Pact Coffee</p>
+    </div>
+    <p class="coffee-stars" role="img" aria-label="Rated 2.5 out of 5">★★<span class="coffee-half-star" aria-hidden="true"><span>★</span></span><span aria-hidden="true">☆☆</span><span class="coffee-rating-num">2.5/5</span></p>
+  </header>
+  <p class="coffee-roast"><span>Roast · Medium / Dark</span><span class="coffee-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
+  <dl class="coffee-meta">
+    <div><dt>Origin</dt><dd>Brazil — Maria Isabel Botrel Reis; Mundo Novo, Arara, Asa Branca, Topázio and Catuaí, natural</dd></div>
+    <div><dt>Brew</dt><dd>AeroPress</dd></div>
+  </dl>
+  <p class="coffee-notes">A standard cup — nothing special about it. First tasting only.</p>
+</article>
 
 <article class="coffee-card" data-roast="light" data-rating="1">
   <header class="coffee-card-head">
