@@ -471,6 +471,8 @@ title: Books
 
 📚 The Testaments: Margaret Atwood
 
+✅ Exoplanet: Benjamin Percy and Andy Weir - December 2026 👍
+
 ✅ The Handmaid's Tale: Margaret Atwood - November 2026 🆗
 
 ✅ The Three-Body Problem: Cixin Liu - October 2026 🆗
