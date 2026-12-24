@@ -9,7 +9,7 @@ title: Coffee
   <h1 id="coffee-title">Coffee</h1>
   <p class="coffee-lede">☕ I drink coffee black. Brewed with an AeroPress, one bag at a time, rated out of five.</p>
   <ul class="coffee-stats" aria-label="At a glance">
-    <li><strong>31</strong><span>coffees tried</span></li>
+    <li><strong>32</strong><span>coffees tried</span></li>
     <li><strong>6</strong><span>roasters</span></li>
     <li><strong>3.1 / 5</strong><span>average rating</span></li>
     <li><strong>Black</strong><span>AeroPress, always</span></li>
@@ -19,7 +19,7 @@ title: Coffee
 <section class="coffee-advent" aria-label="Pact advent calendar">
   <p class="coffee-advent-eyebrow">December · Pact advent calendar</p>
   <p class="coffee-advent-text">One new coffee a day through December, tasted and added here as I go.</p>
-  <p class="coffee-advent-next"><strong>Day 22 done:</strong> Tepanguare — 3/5. <strong>Day 23:</strong> to be confirmed from the sachet.</p>
+  <p class="coffee-advent-next"><strong>Day 23 done:</strong> La Secreta — 4.5/5. <strong>Day 24:</strong> to be confirmed from the sachet.</p>
 </section>
 
 <div class="coffee-controls">
@@ -43,6 +43,22 @@ title: Coffee
 <p class="coffee-empty" id="coffee-empty" hidden>No coffees match that roast.</p>
 
 <div class="coffee-list" id="coffee-list">
+
+<article class="coffee-card" data-roast="light" data-rating="4.5">
+  <header class="coffee-card-head">
+    <div>
+      <h2>Pact Coffee — La Secreta (Advent Day 23)</h2>
+      <p class="coffee-roaster">Pact Coffee</p>
+    </div>
+    <p class="coffee-stars" role="img" aria-label="Rated 4.5 out of 5">★★★★<span class="coffee-half-star" aria-hidden="true"><span>★</span></span><span class="coffee-rating-num">4.5/5</span></p>
+  </header>
+  <p class="coffee-roast"><span>Roast · Light</span><span class="coffee-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
+  <dl class="coffee-meta">
+    <div><dt>Origin</dt><dd>Colombia — Gonzalo Moreno Blanco; Castillo, washed</dd></div>
+    <div><dt>Brew</dt><dd>AeroPress</dd></div>
+  </dl>
+  <p class="coffee-notes">Not much aroma. Light-bodied with a fleeting mouthfeel, but not bitter — the blackcurrant comes through, with an orange zest aftertaste. Slightly sweet, very refreshing and slightly juicy. Would definitely drink again as a daily driver. First tasting only.</p>
+</article>
 
 <article class="coffee-card" data-roast="light" data-rating="3">
   <header class="coffee-card-head">
